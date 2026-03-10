@@ -1,0 +1,35 @@
+2026-03-10 14:57:42,385 - INFO - Loading Sentence Transformer Model...
+2026-03-10 14:57:42,392 - INFO - Use pytorch device_name: cpu
+2026-03-10 14:57:42,393 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-miniLM-L6-v2
+2026-03-10 14:57:48,898 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2026-03-10 14:58:03,732 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-10 15:00:10,755 - INFO - Loading Sentence Transformer Model...
+2026-03-10 15:00:10,761 - INFO - Use pytorch device_name: cpu
+2026-03-10 15:00:10,761 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-miniLM-L6-v2
+2026-03-10 15:00:19,996 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-10 15:03:20,236 - INFO - Loading Sentence Transformer Model...
+2026-03-10 15:03:20,242 - INFO - Use pytorch device_name: cpu
+2026-03-10 15:03:20,242 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-miniLM-L6-v2
+2026-03-10 15:03:28,592 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-10 15:18:30,781 - INFO - Loading Sentence Transformer Model...
+2026-03-10 15:18:30,788 - INFO - Use pytorch device_name: cpu
+2026-03-10 15:18:30,788 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-miniLM-L6-v2
+2026-03-10 15:18:39,040 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-10 15:20:01,850 - INFO - Calculate Cosine Similarity
+2026-03-10 15:20:01,860 - ERROR - Error loading models: unsupported format string passed to Tensor.__format__
+2026-03-10 15:23:35,432 - INFO - Loading Sentence Transformer Model...
+2026-03-10 15:23:35,439 - INFO - Use pytorch device_name: cpu
+2026-03-10 15:23:35,439 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-miniLM-L6-v2
+2026-03-10 15:23:44,188 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-10 15:31:08,440 - INFO - Loading Sentence Transformer Model...
+2026-03-10 15:31:08,447 - INFO - Use pytorch device_name: cpu
+2026-03-10 15:31:08,447 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-miniLM-L6-v2
+2026-03-10 15:31:18,578 - WARNING - From C:\Users\Lotus\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2026-03-10 15:31:51,006 - INFO - Calculate Cosine Similarity
+2026-03-10 15:31:51,015 - INFO - Comparison: Similar
